@@ -17,7 +17,6 @@ import {
 
 type Props = {
   params: Promise<{ id: string }>;
-  searchParams: Promise<{ page?: string }>;
 };
 
 export async function generateStaticParams() {
@@ -38,10 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   });
 }
 
-export default async function ManufacturingCategoryPage({
-  params,
-  searchParams,
-}: Props) {
+export default async function ManufacturingCategoryPage({ params }: Props) {
   const { id: slug } = await params;
 
   if (/^\d+$/.test(slug)) {
@@ -57,13 +53,6 @@ export default async function ManufacturingCategoryPage({
   if (!data) notFound();
 
   const canonical = manufacturingSectionSlug(data.category);
-  const { page: pageParam } = await searchParams;
-  const pageNum = Number(pageParam) || 1;
-
-  // 旧 ?page=N → 静态 /page/N（与博客一致）
-  if (pageNum > 1) {
-    permanentRedirect(manufacturingCategoryListHref(canonical, pageNum));
-  }
 
   if (slug !== canonical) {
     permanentRedirect(manufacturingCategoryListHref(canonical, 1));
