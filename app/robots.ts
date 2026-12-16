@@ -1,11 +1,13 @@
 import type { MetadataRoute } from 'next';
 import { absoluteUrl } from '@/lib/site';
 
-// 仅拒绝「AI 训练 / 数据集抓取」类爬虫：它们抓取内容用于训练模型，
-// 对站点没有引流价值，却贡献 CDN Requests。
+// 拒绝以下 AI 爬虫：
+// - AI 训练 / 数据集抓取类：抓取内容训练模型，无引流价值却贡献 CDN Requests；
+// - meta-webindexer：Meta AI 搜索索引爬虫，实测占全站 46% 流量（17k/天），
+//   流量成本远超其带来的曝光价值，故一并屏蔽（其余 AI 搜索爬虫仍放行）。
 // 注意：robots.txt 是君子协定，只对遵守的爬虫有效，恶意爬虫无视；
 // 且爬虫抓取前仍会请求一次 /robots.txt 本身（该请求照样计数）。
-const aiTrainingBots = [
+const blockedAiBots = [
   'GPTBot',             // OpenAI 训练
   'ClaudeBot',          // Anthropic 训练
   'anthropic-ai',       // Anthropic 旧版
@@ -18,13 +20,14 @@ const aiTrainingBots = [
   'YouBot',
   'Diffbot',
   'ImagesiftBot',
+  'meta-webindexer',    // Meta AI 搜索索引；实测占全站 46% 流量
 ];
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
-        userAgent: aiTrainingBots,
+        userAgent: blockedAiBots,
         disallow: '/',
       },
       // 其余爬虫（含搜索引擎与 OAI-SearchBot / ChatGPT-User / PerplexityBot
