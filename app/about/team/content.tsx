@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/components/link';
 import { useEffect, useState } from 'react';
 import { AboutShell } from '@/components/about-shell';
 import { GalleryTile, imageTitle } from '@/components/gallery-img-hover';

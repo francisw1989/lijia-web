@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/link';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { ArticleEngagement } from '@/components/article-engagement';
 import { CommunityStatsWithLike } from '@/components/community-stats-like';

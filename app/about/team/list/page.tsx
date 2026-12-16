@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/site-title';
-import Link from 'next/link';
+import Link from '@/components/link';
 import { AboutBanner } from '@/components/about-banner';
 import { AboutShell } from '@/components/about-shell';
 import { TeamCards } from '@/components/team-cards';

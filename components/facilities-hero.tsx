@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/link';
 import { HeroMedia } from '@/components/hero-media';
 
 const FACILITY_STATS = [

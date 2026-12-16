@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/link';
 
 /** 首页 Banner CTA：Learn More → Our Facilities；Talk to us → Contact */
 export function HomeBannerActions() {

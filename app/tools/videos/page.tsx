@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/site-title';
-import Link from 'next/link';
+import Link from '@/components/link';
 import { RevealInit } from '@/components/reveal-init';
 import { ToolsVideosContent } from '@/components/tools-videos-content';
 import { getToolsVideos, TOOLS_VIDEOS_HEADING } from '@/lib/tools';

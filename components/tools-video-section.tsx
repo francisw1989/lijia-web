@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/components/link';
 import { isCmsAssetUrl } from '@/lib/cms-asset';
 import { toolsVideoHref } from '@/lib/tools';
 import type { ToolsVideoItem } from '@/lib/tools-static';

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/components/link';
 import { ConnectCta } from '@/components/connect-cta';
 import { CountUp } from '@/components/count-up';
 import { HomeBannerActions } from '@/components/home-banner-actions';

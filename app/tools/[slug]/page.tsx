@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/site-title';
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/components/link';
 import { redirect } from 'next/navigation';
 import { RevealInit } from '@/components/reveal-init';
 import { renderToolsArticleContent } from '@/components/tools-article-page';

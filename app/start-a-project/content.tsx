@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/link';
 import { FormEvent, useState } from 'react';
 import { SuccessDialog } from '@/components/success-dialog';
 import { InquiryCodeField } from '@/components/inquiry-code-field';

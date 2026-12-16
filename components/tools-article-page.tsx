@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/link';
 import { RevealInit } from '@/components/reveal-init';
 import { ArticleDetail } from '@/components/article-detail';
 import type { ToolsArticlePageData } from '@/lib/tools';
