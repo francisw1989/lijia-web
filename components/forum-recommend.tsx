@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/link';
 import { useArticleStatsMap } from '@/components/article-stats-provider';
 import { articleHref, type ArticleListItem } from '@/lib/articles';
 

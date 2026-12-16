@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/link';
 import { articleHref, type ArticleListItem } from '@/lib/articles';
 
 function formatDate(value: string) {

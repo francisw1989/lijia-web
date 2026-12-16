@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/link';
 import { Logo } from './logo';
 import { getFooterNavData } from '@/lib/footer-nav';
 

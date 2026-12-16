@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/link';
 import { pageMetadata } from '@/lib/site-title';
 import { groupSearchResults, searchSiteServer } from '@/lib/search';
 

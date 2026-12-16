@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/site-title';
-import Link from 'next/link';
+import Link from '@/components/link';
 import { HeroMedia } from '@/components/hero-media';
 import { getManufacturingPageData, type MfgComponent } from '@/lib/manufacturing';
 

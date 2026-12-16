@@ -1,5 +1,5 @@
 /** 图集标题去掉常见图片后缀，如 Premises 01.gif → Premises 01 */
-import Link from 'next/link';
+import Link from '@/components/link';
 
 export function imageTitle(value: string) {
   return value.replace(/\.(gif|jpe?g|png|webp|avif|bmp|svg|tiff?)$/i, '').trim();

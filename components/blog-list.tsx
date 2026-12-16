@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/components/link';
 import { ArticleStatsProvider } from '@/components/article-stats-provider';
 import { BlogRecommend } from '@/components/blog-recommend';
 import { CommunityStatsWithLike } from '@/components/community-stats-like';

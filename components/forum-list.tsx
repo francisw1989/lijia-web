@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/link';
 import { ArticleStatsProvider, useArticleStatsMap } from '@/components/article-stats-provider';
 import { ForumCompose } from '@/components/forum-compose';
 import { ForumRecommend } from '@/components/forum-recommend';

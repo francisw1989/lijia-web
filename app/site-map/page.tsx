@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/link';
 import { RevealInit } from '@/components/reveal-init';
 import { getCommunityListPagePaths } from '@/lib/articles';
 import { SITE_MAP_SECTIONS, type SiteMapSection } from '@/lib/site-map';

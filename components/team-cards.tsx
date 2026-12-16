@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/components/link';
 import { TeamBadge } from '@/components/team-badge';
 import { teamMemberHref, type TeamMember } from '@/lib/about';
 import { isCmsAssetUrl } from '@/lib/cms-asset';
