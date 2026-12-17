@@ -10,7 +10,7 @@ export const PROJECT_SERVICE_LINKS = [
 ] as const;
 
 const PROJECT_NAME = 'Start A Project';
-const FALLBACK_BANNER = '/images/banner/1.jpg';
+const FALLBACK_BANNER = 'https://images.wangsanshui.com/img/banner/1.jpg';
 
 export type ProjectPageData = {
   meta: {

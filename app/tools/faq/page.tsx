@@ -44,7 +44,7 @@ export default async function ToolsFaqPage() {
 
         <div className="tools-doc-header">
           <span className="tools-doc-icon">
-            <Image src="/images/t/3.png" alt="FAQ" width={88} height={88} />
+            <Image src="https://images.wangsanshui.com/img/t/3.png" alt="FAQ" width={88} height={88} />
           </span>
           <div>
             <h1 className="tools-doc-heading">FAQ</h1>

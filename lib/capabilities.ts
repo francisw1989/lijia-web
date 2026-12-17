@@ -55,13 +55,13 @@ export type ScopePageData = {
 const SCOPE_ROOT_NAME = 'Scope of capabilities';
 
 const SCOPE_ICONS = [
-  '/images/sc/1.png',
-  '/images/sc/2.png',
-  '/images/sc/3.png',
-  '/images/sc/4.png',
-  '/images/sc/5.png',
-  '/images/sc/6.png',
-  '/images/sc/7.png',
+  'https://images.wangsanshui.com/img/sc/1.png',
+  'https://images.wangsanshui.com/img/sc/2.png',
+  'https://images.wangsanshui.com/img/sc/3.png',
+  'https://images.wangsanshui.com/img/sc/4.png',
+  'https://images.wangsanshui.com/img/sc/5.png',
+  'https://images.wangsanshui.com/img/sc/6.png',
+  'https://images.wangsanshui.com/img/sc/7.png',
 ] as const;
 
 const DEFAULT_SCOPE_IMAGE =

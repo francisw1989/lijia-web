@@ -54,7 +54,7 @@ export function TeamContent({
             <Link href="/about/team/list" className="btn btn-primary btn-pill">
               View More
               <Image
-                src="/images/6.png"
+                src="https://images.wangsanshui.com/img/6.png"
                 alt=""
                 width={16}
                 height={16}
@@ -121,7 +121,7 @@ export function TeamContent({
               );
             }}
           >
-            <Image src="/images/9.png" alt="" width={40} height={40} />
+            <Image src="https://images.wangsanshui.com/img/9.png" alt="" width={40} height={40} />
           </button>
           <div className="img-lightbox-stage" onClick={(e) => e.stopPropagation()}>
             <img
@@ -143,7 +143,7 @@ export function TeamContent({
               );
             }}
           >
-            <Image src="/images/10.png" alt="" width={40} height={40} />
+            <Image src="https://images.wangsanshui.com/img/10.png" alt="" width={40} height={40} />
           </button>
         </div>
       ) : null}

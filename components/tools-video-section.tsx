@@ -90,7 +90,7 @@ export function ToolsVideoSection({
           <div className="flex-row-center mt36">
             <Link href="/tools/videos" className="btn btn-primary btn-pill">
               View More
-              <Image src="/images/6.png" alt="" width={16} height={16} aria-hidden="true" />
+              <Image src="https://images.wangsanshui.com/img/6.png" alt="" width={16} height={16} aria-hidden="true" />
             </Link>
           </div>
         ) : null}

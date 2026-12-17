@@ -8,7 +8,7 @@ import {
   strokeGuide,
 } from './style';
 
-const LOGO_SRC = '/images/logo-2.png';
+const LOGO_SRC = 'https://images.wangsanshui.com/img/logo-2.png';
 /** 与加大后的三行标题齐高 */
 export const LOGO_W = 26;
 export const LOGO_H = (26 * 216) / 211;

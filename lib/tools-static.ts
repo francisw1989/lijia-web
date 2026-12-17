@@ -23,7 +23,7 @@ export const TOOLS_INTRO =
 export const TOOL_GENERATOR = {
   title: 'Template Generator',
   href: '/tools/generator',
-  icon: '/images/t/5.png',
+  icon: 'https://images.wangsanshui.com/img/t/5.png',
 } as const;
 
 export const TOOL_VIDEOS = [
@@ -59,7 +59,7 @@ export const TOOL_VIDEOS = [
   {
     id: 'v4',
     title: 'Factory tour',
-    poster: '/images/history/2019.jpg',
+    poster: 'https://images.wangsanshui.com/img/history/2019.jpg',
     src: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
   },
 ] as const;
@@ -67,5 +67,5 @@ export const TOOL_VIDEOS = [
 export const SAMPLE_BOX = {
   title: 'LIJIA GAME Basic sample box',
   desc: 'Afterwards, we will provide you for free a sample of our latest project, which has carefully prepared various game accessories.',
-  image: '/images/19.png',
+  image: 'https://images.wangsanshui.com/img/19.png',
 };

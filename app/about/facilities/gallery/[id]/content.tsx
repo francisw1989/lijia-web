@@ -75,7 +75,7 @@ export function FacilitiesGalleryGrid({ album }: { album: FacilityAlbumTab }) {
               );
             }}
           >
-            <Image src="/images/9.png" alt="" width={40} height={40} />
+            <Image src="https://images.wangsanshui.com/img/9.png" alt="" width={40} height={40} />
           </button>
           <div className="img-lightbox-stage" onClick={(e) => e.stopPropagation()}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -96,7 +96,7 @@ export function FacilitiesGalleryGrid({ album }: { album: FacilityAlbumTab }) {
               setPreviewIndex((i) => (i === null ? i : (i + 1) % images.length));
             }}
           >
-            <Image src="/images/10.png" alt="" width={40} height={40} />
+            <Image src="https://images.wangsanshui.com/img/10.png" alt="" width={40} height={40} />
           </button>
         </div>
       ) : null}

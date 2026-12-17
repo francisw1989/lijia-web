@@ -18,10 +18,10 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const CERTS = [
-  { name: 'BSCI', image: '/images/2.png' },
-  { name: 'ISO', image: '/images/3.png' },
-  { name: 'SEDEX', image: '/images/4.png' },
-  { name: 'CE', image: '/images/5.png' },
+  { name: 'BSCI', image: 'https://images.wangsanshui.com/img/2.png' },
+  { name: 'ISO', image: 'https://images.wangsanshui.com/img/3.png' },
+  { name: 'SEDEX', image: 'https://images.wangsanshui.com/img/4.png' },
+  { name: 'CE', image: 'https://images.wangsanshui.com/img/5.png' },
 ];
 
 const STATS = [
@@ -152,7 +152,7 @@ export default async function HomePage() {
             <Link href="/capabilities" className="btn btn-primary btn-pill">
               View More
               <Image
-                src="/images/6.png"
+                src="https://images.wangsanshui.com/img/6.png"
                 alt=""
                 width={16}
                 height={16}
@@ -205,7 +205,7 @@ export default async function HomePage() {
                 <div className="flex-row-middle gap-8 mb14 presence-stat-title">
                   <span>{stat.title}</span>
                   <Image
-                    src="/images/6.png"
+                    src="https://images.wangsanshui.com/img/6.png"
                     alt=""
                     width={16}
                     height={16}
@@ -268,7 +268,7 @@ export default async function HomePage() {
             <Link href="/manufacturing" className="btn btn-primary btn-pill">
               View More 
               <Image
-                src="/images/6.png"
+                src="https://images.wangsanshui.com/img/6.png"
                 alt=""
                 width={16}
                 height={16}

@@ -88,7 +88,7 @@ export function ScopeContent({ items }: { items: ScopeItem[] }) {
           aria-label="Previous capability"
           onClick={() => go(-1)}
         >
-          <Image src="/images/9.png" alt="" width={36} height={36} />
+          <Image src="https://images.wangsanshui.com/img/9.png" alt="" width={36} height={36} />
         </button>
 
         <div className="cap-detail-body">
@@ -131,7 +131,7 @@ export function ScopeContent({ items }: { items: ScopeItem[] }) {
           aria-label="Next capability"
           onClick={() => go(1)}
         >
-          <Image src="/images/10.png" alt="" width={36} height={36} />
+          <Image src="https://images.wangsanshui.com/img/10.png" alt="" width={36} height={36} />
         </button>
       </div>
     </>

@@ -97,7 +97,7 @@ export async function pageMetadata(opts: {
   const rawImage =
     String(opts.image || '').trim() ||
     banner.imageUrl ||
-    '/images/logo.png';
+    'https://images.wangsanshui.com/img/logo.png';
   const image = /^https?:\/\//i.test(rawImage)
     ? rawImage
     : absoluteUrl(rawImage.startsWith('/') ? rawImage : `/${rawImage}`);

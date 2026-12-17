@@ -74,7 +74,7 @@ export function FacilitiesContent({
       <AboutShell>
         <div className="box1">
           <Image
-            src="/images/12.png"
+            src="https://images.wangsanshui.com/img/12.png"
             className="box1-deco"
             alt=""
             width={851}
@@ -82,7 +82,7 @@ export function FacilitiesContent({
             aria-hidden
           />
           <Image
-            src="/images/11.png"
+            src="https://images.wangsanshui.com/img/11.png"
             className="box1-photo"
             alt="Julia Wang, President & CEO"
             width={434}
@@ -198,7 +198,7 @@ export function FacilitiesContent({
           >
             View More
             <Image
-              src="/images/6.png"
+              src="https://images.wangsanshui.com/img/6.png"
               alt=""
               width={16}
               height={16}
@@ -235,7 +235,7 @@ export function FacilitiesContent({
               );
             }}
           >
-            <Image src="/images/9.png" alt="" width={40} height={40} />
+            <Image src="https://images.wangsanshui.com/img/9.png" alt="" width={40} height={40} />
           </button>
           <div className="img-lightbox-stage" onClick={(e) => e.stopPropagation()}>
             <img
@@ -255,7 +255,7 @@ export function FacilitiesContent({
               setPreviewIndex((i) => (i === null ? i : (i + 1) % images.length));
             }}
           >
-            <Image src="/images/10.png" alt="" width={40} height={40} />
+            <Image src="https://images.wangsanshui.com/img/10.png" alt="" width={40} height={40} />
           </button>
         </div>
       ) : null}

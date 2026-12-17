@@ -20,7 +20,7 @@ import type { ToolsResourceCard, ToolsVideoItem } from '@/lib/tools-static';
 export type { ToolsResourceCard, ToolsVideoItem } from '@/lib/tools-static';
 
 const TOOLS_NAME = 'Tools & Resources';
-const FALLBACK_BANNER = '/images/banner/1.jpg';
+const FALLBACK_BANNER = 'https://images.wangsanshui.com/img/banner/1.jpg';
 const FALLBACK_HERO_TEXT =
   "Here at Lijia, we're dedicated to improving the process of making games. We think the more we share our manufacturing knowledge and experience with you, the better your game will be.";
 
@@ -113,7 +113,7 @@ const RESOURCE_DEFS: {
     slug: 'terms',
     match: /^terms\s*of\s*sale$/i,
     title: 'Terms of sale',
-    icon: '/images/t/1.png',
+    icon: 'https://images.wangsanshui.com/img/t/1.png',
     intro:
       'Download LIJIA commercial terms and related guidelines for your game production program.',
   },
@@ -121,7 +121,7 @@ const RESOURCE_DEFS: {
     slug: 'safety',
     match: /^safety\s*standard$/i,
     title: 'Safety Standard',
-    icon: '/images/t/2.png',
+    icon: 'https://images.wangsanshui.com/img/t/2.png',
     intro:
       'Safety and compliance documents that help you understand expectations for materials, labeling and testing.',
   },
@@ -129,7 +129,7 @@ const RESOURCE_DEFS: {
     slug: 'dice',
     match: /^dice\s*templates/i,
     title: 'Dice Templates (.PDF)',
-    icon: '/images/t/4.png',
+    icon: 'https://images.wangsanshui.com/img/t/4.png',
     intro:
       'Download printable dice templates and artwork guides for custom dice production.',
   },
@@ -266,20 +266,20 @@ export const getToolsResourceCards = cache(async (): Promise<ToolsResourceCard[]
       id: 'terms',
       title: 'Terms of sale',
       href: '/tools/terms',
-      icon: '/images/t/1.png',
+      icon: 'https://images.wangsanshui.com/img/t/1.png',
     },
     {
       id: 'safety',
       title: 'Safety Standard',
       href: '/tools/safety',
-      icon: '/images/t/2.png',
+      icon: 'https://images.wangsanshui.com/img/t/2.png',
     },
-    { id: 'faq', title: 'FAQ', href: '/tools/faq', icon: '/images/t/3.png' },
+    { id: 'faq', title: 'FAQ', href: '/tools/faq', icon: 'https://images.wangsanshui.com/img/t/3.png' },
     {
       id: 'dice',
       title: 'Dice Templates (.PDF)',
       href: '/tools/dice',
-      icon: '/images/t/4.png',
+      icon: 'https://images.wangsanshui.com/img/t/4.png',
     },
   ];
 

@@ -24,6 +24,9 @@ export async function generateMetadata(): Promise<Metadata> {
   const image = banner.imageUrl || undefined;
   return {
     metadataBase: new URL(getSiteUrl()),
+    icons: {
+      icon: 'https://images.wangsanshui.com/img/favicon.ico',
+    },
     title: {
       default: seo.title,
       // 兜底：未显式设置 absolute 的页面仍套上首页标题（页面名在前）

@@ -106,7 +106,7 @@ export function AboutStorySwiper({ nodes }: { nodes: StoryNode[] }) {
               );
             }}
           >
-            <Image src="/images/9.png" alt="" width={40} height={40} />
+            <Image src="https://images.wangsanshui.com/img/9.png" alt="" width={40} height={40} />
           </button>
           <div className="img-lightbox-stage" onClick={(e) => e.stopPropagation()}>
             <img
@@ -129,7 +129,7 @@ export function AboutStorySwiper({ nodes }: { nodes: StoryNode[] }) {
               setPreviewIndex((i) => (i === null ? i : (i + 1) % nodes.length));
             }}
           >
-            <Image src="/images/10.png" alt="" width={40} height={40} />
+            <Image src="https://images.wangsanshui.com/img/10.png" alt="" width={40} height={40} />
           </button>
         </div>
       ) : null}

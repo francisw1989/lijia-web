@@ -14,10 +14,10 @@ import { useCommunityFormPrefill } from '@/lib/use-community-form-prefill';
 import { useInquiryAuth } from '@/lib/use-inquiry-code';
 
 const INFO_ICONS = {
-  phone: '/images/15.png',
-  email: '/images/16.png',
-  app: '/images/17.png',
-  address: '/images/18.png',
+  phone: 'https://images.wangsanshui.com/img/15.png',
+  email: 'https://images.wangsanshui.com/img/16.png',
+  app: 'https://images.wangsanshui.com/img/17.png',
+  address: 'https://images.wangsanshui.com/img/18.png',
 } as const;
 
 type BannerCopy = {
