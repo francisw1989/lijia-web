@@ -97,6 +97,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...videos.map((item) => `/tools/videos/${item.id}`),
   ]);
 
+  // robots.txt 已禁止抓取该合规页，此处一并移除，避免矛盾信号
+  paths.delete('/tools/cookies-privacy');
+
   // 不写统一的 new Date() lastmod，避免全站同一时间戳的假信号
   return [...paths].map((path) => ({
     url: path === '/' ? base : absoluteUrl(path),
