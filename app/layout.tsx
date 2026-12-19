@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { Analytics } from '@vercel/analytics/next';
 import { League_Spartan } from 'next/font/google';
 import { JsonLd } from '@/components/json-ld';
 import { CookieConsent } from '@/components/cookie-consent';
@@ -78,6 +79,7 @@ export default async function RootLayout({
         <SiteFooter />
         <BackToTop />
         <CookieConsent />
+        <Analytics />
       </body>
     </html>
   );
